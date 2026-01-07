@@ -1,0 +1,4 @@
+project_id = "ncxhvqbdxitsyspizzuj"
+
+[functions.process-review]
+verify_jwt = false
